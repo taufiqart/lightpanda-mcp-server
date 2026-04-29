@@ -1,0 +1,8 @@
+services:
+  lightpanda:
+    build: .
+    container_name: lightpanda
+    ports:
+      - "9222:9222"
+      - "9221:9221"
+    restart: unless-stopped
